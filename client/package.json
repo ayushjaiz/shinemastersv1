@@ -2,8 +2,8 @@
   "name": "worker-registeration",
   "version": "1.0.0",
   "scripts": {
-    "start": "parcel src/index.html",
-    "build": "parcel build src/index.html"
+    "start": "node init && parcel src/index.html",
+    "build": "node init && parcel build src/index.html"
   },
   "keywords": [],
   "author": "",
